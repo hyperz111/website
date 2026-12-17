@@ -1,3 +1,3 @@
-# hyperz111.github.io
+# hyperz111.my.id
 
 My Personal Website
