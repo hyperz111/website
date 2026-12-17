@@ -2,4 +2,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://hyperz111.github.io/sitemap.xml
+Sitemap: https://hyperz111.my.id/sitemap.xml
